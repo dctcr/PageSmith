@@ -1,0 +1,15 @@
+[package]
+name = "pagesmith"
+version = "0.1.0"
+edition = "2021"
+description = "A local educational relational database written in Rust"
+license = "MIT"
+repository = "https://github.com/dctcr/pagesmith"
+readme = "README.md"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+rustyline = "18"
+
+[dev-dependencies]
+tempfile = "3"
