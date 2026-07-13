@@ -5,6 +5,7 @@ target/
 .env
 .env.*
 !.env.example
+pagesmith.db
 
 # Logs and temporary files
 *.log
