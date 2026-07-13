@@ -1,0 +1,29 @@
+# Cargo build output
+target/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# IDE/editor-specific files
+.idea/
+.vscode/
+*.code-workspace
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coverage and profiling output
+coverage/
+tarpaulin-report.html
+*.profraw
