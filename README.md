@@ -14,7 +14,7 @@ PageSmith currently supports a small local SQL workflow:
 
 ```sql
 CREATE TABLE users (id INT, name TEXT, active BOOL);
-INSERT INTO users VALUES (1, 'Ada', true);
+INSERT INTO users VALUES (1, 'Fatima', true);
 SELECT * FROM users;
 SELECT id, name FROM users WHERE active = true;
 ```
