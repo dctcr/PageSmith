@@ -90,7 +90,7 @@ pagesmith> SELECT * FROM users;
 2 rows
 
 pagesmith> SELECT id, name FROM users WHERE active = true;
-+---+---------+
++----+--------+
 | id | name   |
 +----+--------+
 | 1  | Fatima |
